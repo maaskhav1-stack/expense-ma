@@ -1,0 +1,18 @@
+[tool.briefcase]
+project_name = "ExpenseManager"
+bundle = "com.example"
+version = "0.0.1"
+url = "https://github.com/your-username/your-repo-name"
+license.file = "LICENSE"
+author = "Your Name"
+author_email = "you@example.com"
+
+[tool.briefcase.app.expensemanager]
+formal_name = "مدیریت هزینه‌ها"
+description = "اپلیکیشن مدیریت هزینه‌ها"
+long_description = "مدیریت هزینه‌ها با تقویم شمسی"
+sources = ["src/expense_manager"]
+requires = ["toga", "persiantools"]
+
+[tool.briefcase.app.expensemanager.android]
+requires = ["toga-android"]
